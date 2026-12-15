@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Site Tracker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <h1 class="brand">Site Tracker</h1>
+    <nav id="siteList" aria-label="Sites"></nav>
+    <form id="siteForm" class="add-site">
+      <h2>Add a site</h2>
+      <input name="name" placeholder="Site name" required maxlength="80">
+      <input name="location" placeholder="Location" required maxlength="80">
+      <button type="submit">Add site</button>
+    </form>
+  </aside>
+
+  <main id="main">
+    <p class="empty">Select a site, or add one, to see its materials and tasks.</p>
+  </main>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
